@@ -136,7 +136,7 @@ class QuizData extends ChangeNotifier {
         {
           'question': 'In Flutter, which widget is used for layouts?',
           'answers': ['Container', 'LayoutBuilder', 'Scaffold', 'Row and Column'],
-          'correct': 'Row and Column'
+          'correct': 'Row and Column' 
         },
         {
           'question': 'What year was Dart first released?',
